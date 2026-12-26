@@ -1,7 +1,7 @@
 import { Ajv2020 } from 'ajv/dist/2020.js';
 import addFormatsModule from 'ajv-formats';
 import type { ValidateFunction } from 'ajv';
-import { loadTransacaoAutorizadaV1Schema } from '@whoo-internet-co/finance-platform-contracts';
+import { loadTransacaoAutorizadaV1Schema } from '@avocado-bank/finance-platform-contracts';
 import {
   IncompatibleEventVersionError,
   InvalidEventError,
@@ -35,7 +35,7 @@ function describeErrors(errors: ValidateFunction['errors']): string {
  * (ADR-008: consumer contract testing contra a source of truth).
  *
  * O schema canônico é carregado do package
- * `@whoo-internet-co/finance-platform-contracts` e compilado uma única vez
+ * `@avocado-bank/finance-platform-contracts` e compilado uma única vez
  * (Ajv 2020-12 + ajv-formats para `uuid`/`date-time`).
  */
 export class AjvTransacaoAutorizadaValidator implements EventValidator {
