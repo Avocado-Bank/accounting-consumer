@@ -3,7 +3,7 @@ import {
   contractPaths,
   loadTransacaoAutorizadaV1Example,
   loadTransacaoAutorizadaV1Schema,
-} from '@whoo-internet-co/finance-platform-contracts';
+} from '@avocado-bank/finance-platform-contracts';
 import { AjvTransacaoAutorizadaValidator } from '../../src/adapters/inbound/validation/AjvTransacaoAutorizadaValidator.js';
 import { SqsMessageBodyParser } from '../../src/adapters/inbound/sqs/SqsMessageBodyParser.js';
 import { InMemoryIdempotencyRepository } from '../../src/adapters/outbound/idempotency/InMemoryIdempotencyRepository.js';
@@ -22,7 +22,7 @@ import missingEventId from './invalid-examples/missing-event-id.json';
 
 /**
  * Consumer contract testing (ADR-008): o consumer é testado contra o schema e
- * o exemplo OFICIAIS carregados do package @whoo-internet-co/finance-platform-contracts.
+ * o exemplo OFICIAIS carregados do package @avocado-bank/finance-platform-contracts.
  * Os invalid-examples oficiais (excluídos do package publicado) são mantidos
  * em ./invalid-examples (ver SOURCE.md).
  */

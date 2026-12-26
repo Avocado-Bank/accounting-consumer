@@ -1,6 +1,6 @@
 /**
  * Evento de domínio derivado do contrato oficial TransacaoAutorizada v1
- * (source of truth: @whoo-internet-co/finance-platform-contracts, ADR-008).
+ * (source of truth: @avocado-bank/finance-platform-contracts, ADR-008).
  *
  * O domínio declara sua própria representação para não acoplar as camadas
  * internas ao package de contratos; a validação contra o schema oficial
